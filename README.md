@@ -4,6 +4,8 @@ An end-to-end, educational credit-risk analysis using the UCI Default of Credit 
 
 > **Use limitation:** This is a historical research dataset from Taiwan, not Kenyan lending data. The app is a portfolio demonstration, not a lending approval or rejection system. Do not use it for real credit decisions.
 
+**Try the live app:** [Credit Default Risk Analytics](https://mwauramos-credit-default-risk.streamlit.app) · **Source code:** [GitHub repository](https://github.com/Mwauramos/credit-default-risk-prediction)
+
 ## Current results
 
 The selected model is histogram gradient boosting. On the 6,000-record held-out test partition, PR-AUC was **0.557**, ROC-AUC **0.787**, recall **0.552**, precision **0.536**, and Brier score **0.133** at the validation-selected F1 threshold **0.300**. At the fixed 0.50 threshold, recall was 0.362 and precision 0.671. The test set did not select the model or threshold.
@@ -15,8 +17,6 @@ These are modest, historically scoped results. The model ranks risk better than 
 ![Held-out calibration curve](reports/figures/calibration_curve.png)
 
 Walk through the work in [data understanding](notebooks/01_data_understanding.ipynb), [exploration and statistics](notebooks/02_exploration_and_statistics.ipynb), [feature engineering](notebooks/03_feature_engineering.ipynb), and [model evaluation](notebooks/04_model_evaluation.ipynb).
-
-**Live application:** [Credit Default Risk Analytics](https://mwauramos-credit-default-risk.streamlit.app) · **Source repository:** [Mwauramos/credit-default-risk-prediction](https://github.com/Mwauramos/credit-default-risk-prediction)
 
 See [analysis report](reports/analysis_report.md), [model card](MODEL_CARD.md), and [source data documentation](DATA_SOURCE.md).
 
