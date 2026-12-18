@@ -1,0 +1,6 @@
+model,cv_mean_pr_auc,cv_method,validation_pr_auc,validation_roc_auc,best_parameters
+Histogram gradient boosting,0.55524086154929,"4-fold stratified CV, fixed configuration",0.57210976822445,0.7853848149779288,{}
+Random forest,0.5558645945111111,4-fold CV used for RF tuning; score is not an unbiased tuned-model estimate,0.565900889028352,0.7840045695332307,"{""model__n_estimators"": 160, ""model__min_samples_leaf"": 24, ""model__max_features"": 0.7, ""model__max_depth"": 8}"
+Decision tree,0.5176966083291106,"4-fold stratified CV, fixed configuration",0.5262889774191019,0.7684501596579042,{}
+Logistic regression,0.5120564570877506,"4-fold stratified CV, fixed configuration",0.5098720797968838,0.7669260680937212,{}
+Dummy baseline,0.2212222222222222,"4-fold stratified CV, fixed configuration",0.22116666666666668,0.5,{}

@@ -1,0 +1,9 @@
+{
+  "contrast": "sex code 2 minus sex code 1",
+  "difference": -0.033909465375304954,
+  "bootstrap_95_low": -0.04357339214886647,
+  "bootstrap_95_high": -0.024275806749330612,
+  "replicates": 2500,
+  "seed": 2026,
+  "interpretation": "descriptive association, not causation or a fairness conclusion"
+}

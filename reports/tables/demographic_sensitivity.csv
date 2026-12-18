@@ -1,0 +1,3 @@
+feature_policy,validation_pr_auc,validation_roc_auc
+Demographics included,0.5098720797968838,0.7669260680937212
+"Sex, age, education, and marital status excluded",0.5068679258556859,0.7620437663106906
