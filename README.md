@@ -38,13 +38,12 @@ credit-default-risk-prediction/
 
 ## Reproduce
 
-Python 3.14 is used for the generated model artifacts. Create an environment and install dependencies:
+Python 3.14 is used for the generated model artifacts. Run these commands from a terminal where Python 3.14 is available as `python`:
 
 ```powershell
-py -3.14 -m venv .venv
+python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt -r requirements-dev.txt
-.\.venv\Scripts\python.exe scripts
-un_analysis.py
+.\.venv\Scripts\python.exe scripts\run_analysis.py
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
