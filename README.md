@@ -16,6 +16,8 @@ These are modest, historically scoped results. The model ranks risk better than 
 
 Walk through the work in [data understanding](notebooks/01_data_understanding.ipynb), [exploration and statistics](notebooks/02_exploration_and_statistics.ipynb), [feature engineering](notebooks/03_feature_engineering.ipynb), and [model evaluation](notebooks/04_model_evaluation.ipynb).
 
+**Live application:** [Credit Default Risk Analytics](https://mwauramos-credit-default-risk.streamlit.app) · **Source repository:** [Mwauramos/credit-default-risk-prediction](https://github.com/Mwauramos/credit-default-risk-prediction)
+
 See [analysis report](reports/analysis_report.md), [model card](MODEL_CARD.md), and [source data documentation](DATA_SOURCE.md).
 
 ## Project structure
